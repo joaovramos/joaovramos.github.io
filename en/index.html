@@ -1,176 +1,33 @@
-<!DOCTYPE html>
-
-<html lang="en">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>João Ramos | IT Infrastructure, Analytics &amp; BI, ITSM &amp; Automation</title>
-<meta content="Professional portfolio of João Ramos: IT infrastructure, Analytics &amp; BI, ITSM/ITAM, SAP/AMS, automation and systems integration." name="description"/>
-<meta content="João Ramos" name="author"/>
-<meta content="João Ramos, Infraestrutura de TI, ITSM, GLPI, SAP, Power BI, Business Intelligence, Automação, n8n, Redes, SQL" name="keywords"/>
-<meta content="index, follow" name="robots"/>
-<meta content="João Ramos | IT Infrastructure, Analytics &amp; BI, ITSM &amp; Automation" property="og:title"/>
-<meta content="Professional portfolio of João Ramos: IT infrastructure, Analytics &amp; BI, ITSM/ITAM, SAP/AMS, automation and systems integration." property="og:description"/>
-<meta content="website" property="og:type"/>
-<meta content="https://joaovramos.github.io/" property="og:url"/>
-<meta content="https://joaovramos.github.io/foto_perfil.jpg" property="og:image"/>
-<style>
-    * { margin:0; padding:0; box-sizing:border-box; }
-    body { font-family:'Segoe UI',Arial,sans-serif; background:#f3f6fa; color:#30395c; line-height:1.6; }
-
-    header { background: linear-gradient(90deg, #1b77c2 65%, #42c3e5 100%); color:#fff; padding:30px 20px; }
-    .header-container { max-width:1200px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:20px; }
-    .header-text { flex:1; text-align:left; min-width:260px; }
-    .header-text h1 { font-size:2.1rem; font-weight:700; margin-bottom:8px; }
-    .header-text p { font-size:1.02rem; max-width:620px; }
-    .header-profile { display:flex; align-items:center; gap:18px; }
-    .header-profile img { width:82px; height:82px; border-radius:50%; object-fit:cover; border:3px solid rgba(255,255,255,0.85); }
-    .header-profile-info { font-size:0.9rem; opacity:0.95; }
-
-    .cta-header { background:#fff; color:#1b77c2; border:none; font-weight:600; border-radius:25px; padding:12px 28px; font-size:0.95rem; cursor:pointer; white-space:nowrap; }
-    .cta-header:hover { background:#1b77c2; color:#fff; }
-
-    .section { background:#fff; border-radius:20px; box-shadow:0 8px 30px rgba(0,30,70,0.12); padding:40px 30px; margin:40px auto; max-width:1100px; }
-    .section-title { font-size:2rem; color:#1b77c2; font-weight:600; margin-bottom:8px; text-align:center; }
-    .section-subtitle { font-size:1.03rem; color:#1b77c2; text-align:center; margin-bottom:24px; opacity:0.9; }
-
-    .skills-grid, .cards-grid, .cases-grid, .about-grid, .downloads-grid {
-      display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:25px; margin-top:24px;
-    }
-    .card, .case-card, .about-card, .download-card {
-      background:#f8fbff; border-radius:15px; padding:22px; text-align:left; box-shadow:0 5px 20px rgba(0,30,70,0.1);
-    }
-    .card h3, .case-card h3, .about-card h3, .download-card h3 { color:#1b77c2; font-size:1.25rem; margin-bottom:8px; }
-    .card p, .case-card p, .about-card p, .download-card p { color:#555; font-size:0.96rem; text-align:justify; }
-    .card li, .about-card li { text-align:justify; }
-    .case-meta { text-align:justify; }
-    .section > p:not(.section-subtitle):not(.tagline) { text-align:justify; }
-    .about-card { height:100%; }
-    .about-card ul { padding-left:20px; }
-    .final-cta { text-align:center; margin-top:30px; padding-top:24px; border-top:1px solid #e6edf5; }
-    .final-cta p { max-width:760px; margin:0 auto 16px; color:#555; text-align:center; }
-    .final-cta .projects-btn { display:inline-block; text-decoration:none; }
-    .card ul, .about-card ul { padding-left:18px; margin-top:8px; color:#555; font-size:0.95rem; }
-    .card li, .about-card li { margin-bottom:6px; }
-
-    .tagline { text-align:center; font-size:0.95rem; color:#555; margin-top:10px; }
-
-    .case-meta { font-size:0.9rem; color:#666; margin-top:8px; }
-    .case-meta strong { color:#1b77c2; }
-
-    .github-link {
-      display:inline-flex;
-      align-items:center;
-      gap:6px;
-      margin-top:14px;
-      background:#1b77c2;
-      color:#fff;
-      padding:10px 24px;
-      border-radius:20px;
-      text-decoration:none;
-      font-weight:600;
-      font-size:0.94rem;
-    }
-    .github-link:hover { background:#42c3e5; }
-
-    .form-container { max-width:500px; margin:0 auto; }
-    .form-group input, .form-group textarea { width:100%; margin:12px 0; padding:13px; border:2px solid #e1e8f0; border-radius:12px; font-size:1rem; }
-    .form-btn { background:#1b77c2; color:white; border:none; padding:14px 36px; border-radius:24px; font-size:1.05rem; font-weight:600; cursor:pointer; width:100%; }
-    .form-btn:hover { background:#42c3e5; }
-
-    .about-card img { width:80px; height:80px; border-radius:50%; margin-bottom:10px; object-fit:cover; }
-
-    .downloads-grid .download-card a { color:#1b77c2; text-decoration:none; font-weight:600; }
-    .cv-card h3 { white-space:nowrap; font-size:1.12rem; }
-
-    .projects-header {
-      display:flex;
-      align-items:flex-end;
-      justify-content:space-between;
-      gap:20px;
-      flex-wrap:wrap;
-    }
-    .projects-header-text { flex:1; text-align:center; }
-    .projects-header-actions { min-width:220px; text-align:right; }
-
-    .projects-btn {
-      background:#1b77c2;
-      color:#fff;
-      border:none;
-      padding:10px 26px;
-      border-radius:22px;
-      font-weight:600;
-      font-size:0.95rem;
-      cursor:pointer;
-    }
-    .projects-btn:hover { background:#42c3e5; }
-
-    footer { background:#1b77c2; color:#fff; text-align:center; padding:26px 20px; margin-top:40px; }
-    .footer-links a { color:#fff; margin:0 12px; text-decoration:none; font-weight:600; font-size:0.95rem; }
-    .footer-note { font-size:0.85rem; opacity:0.9; margin-top:6px; }
-
-    @media (max-width:768px) {
-      .header-container { flex-direction:column; text-align:center; }
-      .header-text { text-align:center; }
-      .header-profile { justify-content:center; }
-      .header-text h1 { font-size:1.8rem; }
-      .projects-header { flex-direction:column; align-items:center; }
-      .projects-header-actions { text-align:center; }
-    }
-  
-    /* Seletor de idioma */
-    .language-switcher {
-      max-width:1100px; margin:0 auto; padding:14px 20px 0;
-      display:flex; justify-content:flex-end; gap:6px;
-    }
-    .language-switcher a {
-      color:#1b77c2; text-decoration:none; font-size:.82rem; font-weight:700;
-      padding:6px 9px; border-radius:8px; transition:background .2s ease,color .2s ease;
-    }
-    .language-switcher a:hover { background:#eef6fc; }
-    .language-switcher a.active { background:#1b77c2; color:#fff; pointer-events:none; }
-    @media (max-width:768px) {
-      .language-switcher { justify-content:center; padding-top:10px; }
-    }
-
-  </style>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-23PLDEMBZC"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-23PLDEMBZC');
-</script>
-</head>
-<body>
-  <nav class="language-switcher" aria-label="Language selector">
-    <a href="../">🇧🇷 PT</a>
-    <a href="#" class="active" aria-current="page">🇺🇸 EN</a>
-    <a href="../es/">🇪🇸 ES</a>
-  </nav>
-
-<!-- HEADER / INTRO PORTFÓLIO -->
-<header>
-<div class="header-container">
-<div class="header-text">
-<div class="header-profile">
-<img alt="Foto de perfil de João Ramos" src="../foto_perfil.jpg"/>
-<div class="header-profile-info">
-<strong>João Ramos</strong><br/>
-            Infrastructure • ITSM • SAP • Data &amp; BI • Automation
-          </div>
-</div>
-<h1>Technology applied to operations and business</h1>
-<p>A career built from infrastructure and corporate environment support to service management, data, BI and automation. Here I present real-world experience and solutions in anonymized form, highlighting the problem, technical approach and results achieved.</p>
-</div>
-<button class="cta-header" onclick="document.getElementById('projetos').scrollIntoView({behavior:'smooth'})">
-        View projects and case studies
-      </button>
-</div>
-</header>
-<!-- RESUMO PROFISSIONAL -->
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>João Victor Ramos — Infrastructure, ITSM, automation and BI</title>
+<meta name="description" content="Explore my infrastructure, GLPI service management, systems integration and Power BI projects.">
+<link rel="canonical" href="https://joaovramos.github.io/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://joaovramos.github.io/">
+<link rel="alternate" hreflang="en" href="https://joaovramos.github.io/en/">
+<link rel="alternate" hreflang="es" href="https://joaovramos.github.io/es/">
+<meta property="og:title" content="João Victor Ramos — Infrastructure, ITSM, automation and BI">
+<meta property="og:description" content="Explore my infrastructure, GLPI service management, systems integration and Power BI projects.">
+<meta property="og:url" content="https://joaovramos.github.io/en/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://joaovramos.github.io/foto_perfil.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"João Victor Ramos","url":"https://joaovramos.github.io/en/","description":"Explore my infrastructure, GLPI service management, systems integration and Power BI projects."}</script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<nav><a class="brand" href="../en/">João Victor Ramos</a>
+<a href="../en/solucoes/">Business solutions</a>
+<div class="langs"><a  href="../">PT</a><a aria-current="page" href="../en/">EN</a><a  href="../es/">ES</a></div></nav>
+<main id="main"><header><div class="hero"><div>
+<small>Portfolio / TI</small>
+<h1>Infrastructure, IT services and automation</h1>
+<p>Explore my infrastructure, GLPI service management, systems integration and Power BI projects.</p>
+<div class="row"><a class="btn" href="#projetos">View projects →</a>
+<a href="../en/solucoes/">Business solutions</a></div></div>
+<img src="../foto_perfil.jpg" alt="João Victor Ramos">
+</div></header>
 <section class="section">
 <h2 class="section-title">Professional profile</h2>
 <p class="section-subtitle">Multidisciplinary experience focused on continuity, efficiency and information for decision-making</p>
@@ -346,40 +203,13 @@
 </div>
 <div class="final-cta">
 <p>If my experience is relevant to an opportunity, project or professional connection, feel free to get in touch.</p>
-<button class="projects-btn" onclick="document.getElementById('contato').scrollIntoView({behavior:'smooth'})">
+<a class="btn" href="#contato">
         Get in touch
-      </button>
+      </a>
 </div>
 </section>
 <!-- CONTATO -->
 <section class="section" id="contato">
 <h2 class="section-title">Let's connect</h2>
 <p class="section-subtitle">For professional opportunities, networking and conversations about technology, data, infrastructure and automation</p>
-<form action="https://formsubmit.co/joaovramos@gmail.com" class="form-container" method="POST">
-<input name="_subject" type="hidden" value="Contato via portfólio — João Ramos"/>
-<input name="_captcha" type="hidden" value="false"/>
-<div class="form-group">
-<input name="nome" placeholder="Your name" required="" type="text"/>
-<input name="email" placeholder="Your email" required="" type="email"/>
-<input name="assunto" placeholder="Subject (e.g. project, opportunity, networking)" type="text"/>
-</div>
-<div class="form-group">
-<textarea name="mensagem" placeholder="Message or context..." required="" rows="5"></textarea>
-</div>
-<button class="form-btn" type="submit">Send message</button>
-</form>
-</section>
-<!-- FOOTER -->
-<footer>
-<p>© 2026 Technology applied to operations and business — João Ramos</p>
-<div class="footer-links">
-<a href="https://www.linkedin.com/in/joao-v-ramos/" target="_blank">LinkedIn</a>
-<a href="https://github.com/joaovramos" target="_blank">GitHub</a>
-<a href="mailto:joaovramos@gmail.com">E-mail</a>
-</div>
-<p class="footer-note">
-      This is a personal and technical portfolio and does not constitute a commercial, consulting or advertising service.
-    </p>
-</footer>
-</body>
-</html>
+<a href="mailto:joaovramos@gmail.com">joaovramos@gmail.com</a></section></main><footer>© 2026 João Victor Ramos · <a href="../en/solucoes/">Business solutions</a></footer></body></html>
