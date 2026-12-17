@@ -44,3 +44,27 @@ summary{cursor:pointer;font-weight:bold}
 .skip{position:absolute;left:-9999px}
 .skip:focus{left:8px;top:8px;background:white;padding:10px}
 @media(max-width:760px){.hero{display:flex;flex-direction:column;align-items:stretch;gap:28px}.hero img{order:-1;width:108px}nav{gap:12px;padding:16px 0}.brand{width:100%}.langs{margin-left:auto}section{padding:32px 0}.row{gap:12px}body{font-size:16px}}
+#demo{display:grid;grid-template-columns:minmax(0,1.28fr) minmax(0,1fr);gap:24px;align-items:start}
+.chat,.desk{background:white;border:1px solid #c9dbd6;border-radius:18px;overflow:hidden}
+.chathead{display:flex;gap:12px;align-items:center;color:white;background:#104742;padding:15px;font-size:13px}
+.chathead strong{font-size:17px}.chathead b{background:#b4f3d6;color:#113d36;border-radius:50%;padding:10px}
+#demo button{font-size:15px;padding:10px 13px;min-height:44px}
+#restart{margin-left:auto;background:white;color:#124237}
+#log{height:295px;overflow:auto;padding:16px;background:#eaf2ee;display:flex;flex-direction:column;gap:9px}
+#log>div{max-width:87%;padding:9px 13px;border-radius:13px;font-size:16px;box-shadow:0 1px 2px #163a321a}
+#log time{font-size:12px;display:block;text-align:right;color:#40605a}
+.received{align-self:flex-start;background:white;border-top-left-radius:2px!important}
+.sent{align-self:flex-end;background:#bff2d5;border-top-right-radius:2px!important}
+#typing{font-size:13px;height:24px;padding-left:15px;background:#eaf2ee}
+#choices,form{display:flex;flex-wrap:wrap;gap:7px;padding:12px}
+#choices button{border:1px solid #86b7ad;color:#07574c;background:#f2fbf8}
+#choices button:hover{background:#cef3e4}
+.chat form{border-top:1px solid #d7e5e0;flex-wrap:nowrap}
+.chat input{flex:1;min-width:0;border:1px solid #77948c;border-radius:7px;padding:10px;font-size:16px}
+.desk{padding:24px;border-top:5px solid #00765d}
+.desk dl{display:grid;grid-template-columns:1fr 1.4fr}
+.desk dt,.desk dd{padding:13px 0;border-bottom:1px solid #dae7e2;margin:0}
+.desk dd{font-weight:700;text-align:right;color:#06584e}
+.desk p{font-size:14px;color:#465d64}
+@media(max-width:850px){#demo{grid-template-columns:minmax(0,1fr)}.desk{padding:17px}.chathead{padding:10px;gap:7px}.chathead b{padding:6px}#log{height:240px}#demo button{padding:8px}.chathead strong{font-size:15px}.chathead{font-size:12px}}
+.chathead b,#restart{flex:none;white-space:nowrap}.chathead>div{min-width:0}#log>div{flex:none}
