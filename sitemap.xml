@@ -1,6 +1,17 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-   <url>
-      <loc>https://joaovramos.github.io/</loc>
-   </url>
+<url><loc>https://joaovramos.github.io/</loc></url>
+<url><loc>https://joaovramos.github.io/solucoes/</loc></url>
+<url><loc>https://joaovramos.github.io/solucoes/atendimento/</loc></url>
+<url><loc>https://joaovramos.github.io/solucoes/agenda/</loc></url>
+<url><loc>https://joaovramos.github.io/solucoes/vistorias/</loc></url>
+<url><loc>https://joaovramos.github.io/en/</loc></url>
+<url><loc>https://joaovramos.github.io/en/solucoes/</loc></url>
+<url><loc>https://joaovramos.github.io/en/solucoes/atendimento/</loc></url>
+<url><loc>https://joaovramos.github.io/en/solucoes/agenda/</loc></url>
+<url><loc>https://joaovramos.github.io/en/solucoes/vistorias/</loc></url>
+<url><loc>https://joaovramos.github.io/es/</loc></url>
+<url><loc>https://joaovramos.github.io/es/solucoes/</loc></url>
+<url><loc>https://joaovramos.github.io/es/solucoes/atendimento/</loc></url>
+<url><loc>https://joaovramos.github.io/es/solucoes/agenda/</loc></url>
+<url><loc>https://joaovramos.github.io/es/solucoes/vistorias/</loc></url>
 </urlset>
